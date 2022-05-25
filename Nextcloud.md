@@ -2,6 +2,7 @@
  * Social Login
  * Calendar
  * Contacts
+ * Notes
  * Deck
 
 ## Notes
